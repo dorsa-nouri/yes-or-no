@@ -7,7 +7,7 @@ A lightweight, responsive Vue 3 web app that answers yes-or-no questions with an
 
 - **Instant verdicts in motion:** Fetches `yes`, `no`, or `maybe` responses with matching GIFs and color-coded badges.
 - **Responsive & mobile-first:** Adapts cleanly from small phones (stacked input/button, `4:3` media frame) to desktop (`16:10` media frame, inline form).
-- **Light & dark themes:** Automatically follows system `prefers-color-scheme` using CSS custom properties.
+- **Light & dark themes:** Automatically follows system `prefers-color-scheme` using CSS custom and `Tailwind` properties.
 - **Accessible by default:** Labelled inputs, `aria-live` status regions, descriptive GIF `alt` text, and a static verdict panel when `prefers-reduced-motion: reduce` is enabled.
 - **Resilient networking:** 10-second request timeout, response validation, and a one-click retry state on errors.
 
