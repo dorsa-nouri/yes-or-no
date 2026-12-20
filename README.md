@@ -1,5 +1,6 @@
 # Yes or No Oracle
 live Demo : [https://yes-or-no123-sage.vercel.app/](https://yes-or-no123-sage.vercel.app/)
+
 A lightweight, responsive Vue 3 web app that answers yes-or-no questions with an animated GIF verdict from the free [Yes/No API](https://yesno.wtf).
 
 ## Features
