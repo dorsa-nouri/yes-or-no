@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+
+  --bg: #f4f0ea;
+  --ink: #1b1826;
+  --muted: #6f6980;
+  --card: rgba(255, 255, 255, 0.78);
+  --card-border: rgba(27, 24, 38, 0.08);
+  --field: #ffffff;
+  --field-border: rgba(27, 24, 38, 0.11);
+  --chip: rgba(255, 255, 255, 0.55);
+  --chip-border: rgba(27, 24, 38, 0.1);
+  --btn-bg: #1b1826;
+  --btn-hover: #342f4d;
+  --btn-ink: #ffffff;
+  --accent: #5b46e0;
+  --accent-soft: rgba(91, 70, 224, 0.16);
+  --placeholder: #9d97ad;
+  --media-bg: #ebe7f8;
+  --skeleton-a: #e9e4f7;
+  --skeleton-b: #faf8ff;
+  --glow-violet: rgba(124, 102, 255, 0.5);
+  --glow-peach: rgba(255, 170, 140, 0.5);
+  --glow-mint: rgba(110, 220, 196, 0.42);
+  --shadow-card: 0 40px 80px -44px rgba(48, 34, 130, 0.5), 0 2px 6px rgba(27, 24, 38, 0.04);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0d16;
+    --ink: #f3effb;
+    --muted: #a59eb8;
+    --card: rgba(26, 23, 38, 0.72);
+    --card-border: rgba(255, 255, 255, 0.09);
+    --field: rgba(255, 255, 255, 0.05);
+    --field-border: rgba(255, 255, 255, 0.1);
+    --chip: rgba(255, 255, 255, 0.04);
+    --chip-border: rgba(255, 255, 255, 0.1);
+    --btn-bg: #f3effb;
+    --btn-hover: #ffffff;
+    --btn-ink: #16131f;
+    --accent: #a595ff;
+    --accent-soft: rgba(165, 149, 255, 0.2);
+    --placeholder: #7d7691;
+    --media-bg: #1c192b;
+    --skeleton-a: #1c192b;
+    --skeleton-b: #2c2745;
+    --glow-violet: rgba(101, 80, 255, 0.4);
+    --glow-peach: rgba(255, 130, 100, 0.2);
+    --glow-mint: rgba(70, 190, 165, 0.18);
+    --shadow-card: 0 40px 80px -40px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.25);
+  }
+}
+
+@layer base {
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
