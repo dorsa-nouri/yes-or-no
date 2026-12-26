@@ -45,13 +45,15 @@ onBeforeUnmount(() => {
 })
 
 function submitQuestion() {
-  if (status.value === 'answer') {
-    question.value = ''
-    askedQuestion.value = ''
-    reset()
+  const trimmed = question.value.trim()
+  if (!trimmed) {
+    if (status.value === 'answer') {
+      askedQuestion.value = ''
+      reset()
+    }
     return
   }
-  askedQuestion.value = question.value.trim()
+  askedQuestion.value = trimmed
   ask()
 }
 

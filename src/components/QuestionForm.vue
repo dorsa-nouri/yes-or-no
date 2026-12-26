@@ -13,7 +13,7 @@ const question = defineModel({ type: String, default: '' })
 
 const buttonLabel = computed(() => {
   if (props.loading) return 'Asking'
-  return props.hasVerdict ? 'Ask again' : 'Ask'
+  return props.hasVerdict && !question.value.trim() ? 'Ask again' : 'Ask'
 })
 
 function submit() {
